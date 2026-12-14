@@ -129,6 +129,17 @@
       <!-- Dirender otomatis oleh JavaScript -->
     </section>
 
+    <!-- Footer Logo CSSMoRA -->
+    <footer class="mt-10 flex flex-col items-center justify-center">
+      <div class="rounded-full bg-white/80 px-5 py-2 shadow-sm border border-white/90 backdrop-blur-md">
+        <img
+          src="logo-cssmora.png"
+          alt="Logo CSSMoRA"
+          class="h-10 sm:h-11 w-auto object-contain"
+        />
+      </div>
+    </footer>
+
   </main>
 
   <!-- Modal Editor Tautan -->
